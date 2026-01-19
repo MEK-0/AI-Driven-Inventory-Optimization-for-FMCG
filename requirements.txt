@@ -1,0 +1,20 @@
+# --- Core Data Science ---
+numpy>=1.24.3
+pandas>=2.0.3
+scikit-learn>=1.3.0
+scipy>=1.10.1
+
+# --- Machine Learning Models ---
+xgboost>=2.0.0
+prophet>=1.1.4  # Facebook Prophet
+
+# --- Visualization ---
+matplotlib>=3.7.2
+seaborn>=0.12.2
+
+# --- Jupyter & Utilities ---
+jupyterlab>=4.0.5
+ipykernel>=6.25.1
+ipywidgets>=8.1.0
+tqdm>=4.66.1
+openpyxl>=3.1.2

@@ -1,0 +1,27 @@
+# --- Python & Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment (Sanal Ortam) ---
+venv/
+env/
+.env
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+
+# --- Data Files (Veri Repoya Atılmaz!) ---
+# Klasör yapısı kalsın ama içindeki büyük dosyalar gitmesin diye:
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- IDE Settings ---
+.vscode/
+.idea/
